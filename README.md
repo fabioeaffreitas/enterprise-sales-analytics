@@ -158,3 +158,17 @@ This project is part of an ongoing professional development initiative focused o
 Microsoft AdventureWorks2025 sample database.
 
 This project is intended for educational and professional portfolio purposes.
+
+## Third-Party Data and Licensing
+
+This project uses the Microsoft AdventureWorks2025 sample database for educational and professional portfolio purposes.
+
+The AdventureWorks sample database is distributed as part of the Microsoft SQL Server Samples repository.
+
+- **Source:** [Microsoft SQL Server Samples](https://github.com/microsoft/sql-server-samples)
+- **Third-party licence:** [MIT License](./THIRD-PARTY-LICENSE.txt)
+- **Copyright:** Microsoft Corporation.
+
+The original third-party licence and copyright notice are preserved in this repository.
+
+This is an independent portfolio project and is not affiliated with or endorsed by Microsoft.
