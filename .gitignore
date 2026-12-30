@@ -1,0 +1,63 @@
+# Enterprise Sales Analytics
+# Git ignore configuration
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*.bak
+
+# SQL Server database files and backups
+*.mdf
+*.ndf
+*.ldf
+*.trn
+*.bacpac
+*.dacpac
+
+# SQL Server Management Studio
+*.ssms_suo
+*.suo
+*.user
+.vs/
+
+# Power BI temporary and local files
+*.pbit
+*.pbix.tmp
+*.pbix.bak
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*.pfx
+*.pem
+*.key
+
+# Local configuration
+config.local.json
+settings.local.json
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Operating system metadata
+.DS_Store
